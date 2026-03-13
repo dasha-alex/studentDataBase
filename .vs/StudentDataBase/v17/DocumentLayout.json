@@ -1,0 +1,131 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\student\\source\\repos\\StudentDataBase\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{205534B8-B7EE-4CF4-8B35-F02806D04653}|StudentDataBase\\StudentDataBase.csproj|c:\\users\\student\\source\\repos\\studentdatabase\\studentdatabase\\addstudentform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{205534B8-B7EE-4CF4-8B35-F02806D04653}|StudentDataBase\\StudentDataBase.csproj|solutionrelative:studentdatabase\\addstudentform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{205534B8-B7EE-4CF4-8B35-F02806D04653}|StudentDataBase\\StudentDataBase.csproj|C:\\Users\\student\\source\\repos\\StudentDataBase\\studentdatabase\\addstudentform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{205534B8-B7EE-4CF4-8B35-F02806D04653}|StudentDataBase\\StudentDataBase.csproj|solutionrelative:studentdatabase\\addstudentform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{205534B8-B7EE-4CF4-8B35-F02806D04653}|StudentDataBase\\StudentDataBase.csproj|C:\\Users\\student\\source\\repos\\StudentDataBase\\studentdatabase\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{205534B8-B7EE-4CF4-8B35-F02806D04653}|StudentDataBase\\StudentDataBase.csproj|solutionrelative:studentdatabase\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{205534B8-B7EE-4CF4-8B35-F02806D04653}|StudentDataBase\\StudentDataBase.csproj|C:\\Users\\student\\source\\repos\\StudentDataBase\\studentdatabase\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{205534B8-B7EE-4CF4-8B35-F02806D04653}|StudentDataBase\\StudentDataBase.csproj|solutionrelative:studentdatabase\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{205534B8-B7EE-4CF4-8B35-F02806D04653}|StudentDataBase\\StudentDataBase.csproj|C:\\Users\\student\\source\\repos\\StudentDataBase\\studentdatabase\\studentsclass.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{205534B8-B7EE-4CF4-8B35-F02806D04653}|StudentDataBase\\StudentDataBase.csproj|solutionrelative:studentdatabase\\studentsclass.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{205534B8-B7EE-4CF4-8B35-F02806D04653}|StudentDataBase\\StudentDataBase.csproj|C:\\Users\\student\\source\\repos\\StudentDataBase\\studentdatabase\\student.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{205534B8-B7EE-4CF4-8B35-F02806D04653}|StudentDataBase\\StudentDataBase.csproj|solutionrelative:studentdatabase\\student.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{205534B8-B7EE-4CF4-8B35-F02806D04653}|StudentDataBase\\StudentDataBase.csproj|C:\\Users\\student\\source\\repos\\StudentDataBase\\studentdatabase\\addstudentform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{205534B8-B7EE-4CF4-8B35-F02806D04653}|StudentDataBase\\StudentDataBase.csproj|solutionrelative:studentdatabase\\addstudentform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 79,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "AddStudentForm.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\student\\source\\repos\\StudentDataBase\\StudentDataBase\\AddStudentForm.Designer.cs",
+              "RelativeDocumentMoniker": "StudentDataBase\\AddStudentForm.Designer.cs",
+              "ToolTip": "C:\\Users\\student\\source\\repos\\StudentDataBase\\StudentDataBase\\AddStudentForm.Designer.cs",
+              "RelativeToolTip": "StudentDataBase\\AddStudentForm.Designer.cs",
+              "ViewState": "AgIAAIsAAAAAAAAAAAAAAKEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-06T18:22:08.172Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "AddStudentForm.cs",
+              "DocumentMoniker": "C:\\Users\\student\\source\\repos\\StudentDataBase\\StudentDataBase\\AddStudentForm.cs",
+              "RelativeDocumentMoniker": "StudentDataBase\\AddStudentForm.cs",
+              "ToolTip": "C:\\Users\\student\\source\\repos\\StudentDataBase\\StudentDataBase\\AddStudentForm.cs",
+              "RelativeToolTip": "StudentDataBase\\AddStudentForm.cs",
+              "ViewState": "AgIAABAAAAAAAAAAAAAUwB0AAAA6AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-05T18:21:21.842Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "AddStudentForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "DocumentMoniker": "C:\\Users\\student\\source\\repos\\StudentDataBase\\StudentDataBase\\AddStudentForm.cs",
+              "RelativeDocumentMoniker": "StudentDataBase\\AddStudentForm.cs",
+              "ToolTip": "C:\\Users\\student\\source\\repos\\StudentDataBase\\StudentDataBase\\AddStudentForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "RelativeToolTip": "StudentDataBase\\AddStudentForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-05T18:02:42.213Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Student.cs",
+              "DocumentMoniker": "C:\\Users\\student\\source\\repos\\StudentDataBase\\StudentDataBase\\Student.cs",
+              "RelativeDocumentMoniker": "StudentDataBase\\Student.cs",
+              "ToolTip": "C:\\Users\\student\\source\\repos\\StudentDataBase\\StudentDataBase\\Student.cs",
+              "RelativeToolTip": "StudentDataBase\\Student.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwAoAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-05T17:54:30.608Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "StudentsClass.cs",
+              "DocumentMoniker": "C:\\Users\\student\\source\\repos\\StudentDataBase\\StudentDataBase\\StudentsClass.cs",
+              "RelativeDocumentMoniker": "StudentDataBase\\StudentsClass.cs",
+              "ToolTip": "C:\\Users\\student\\source\\repos\\StudentDataBase\\StudentDataBase\\StudentsClass.cs",
+              "RelativeToolTip": "StudentDataBase\\StudentsClass.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-05T17:53:28.602Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Form1.cs",
+              "DocumentMoniker": "C:\\Users\\student\\source\\repos\\StudentDataBase\\StudentDataBase\\Form1.cs",
+              "RelativeDocumentMoniker": "StudentDataBase\\Form1.cs",
+              "ToolTip": "C:\\Users\\student\\source\\repos\\StudentDataBase\\StudentDataBase\\Form1.cs",
+              "RelativeToolTip": "StudentDataBase\\Form1.cs",
+              "ViewState": "AgIAABwAAAAAAAAAAAAiwCsAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-05T17:48:37.905Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Form1.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "DocumentMoniker": "C:\\Users\\student\\source\\repos\\StudentDataBase\\StudentDataBase\\Form1.cs",
+              "RelativeDocumentMoniker": "StudentDataBase\\Form1.cs",
+              "ToolTip": "C:\\Users\\student\\source\\repos\\StudentDataBase\\StudentDataBase\\Form1.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "RelativeToolTip": "StudentDataBase\\Form1.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-05T17:40:38.092Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+C:\Users\student\source\repos\StudentDataBase\StudentDataBase\bin\Debug\StudentDataBase.exe.config
+C:\Users\student\source\repos\StudentDataBase\StudentDataBase\bin\Debug\StudentDataBase.exe
+C:\Users\student\source\repos\StudentDataBase\StudentDataBase\bin\Debug\StudentDataBase.pdb
+C:\Users\student\source\repos\StudentDataBase\StudentDataBase\obj\Debug\StudentDataBase.csproj.AssemblyReference.cache
+C:\Users\student\source\repos\StudentDataBase\StudentDataBase\obj\Debug\StudentDataBase.AddStudentForm.resources
+C:\Users\student\source\repos\StudentDataBase\StudentDataBase\obj\Debug\StudentDataBase.Form1.resources
+C:\Users\student\source\repos\StudentDataBase\StudentDataBase\obj\Debug\StudentDataBase.Properties.Resources.resources
+C:\Users\student\source\repos\StudentDataBase\StudentDataBase\obj\Debug\StudentDataBase.csproj.GenerateResource.cache
+C:\Users\student\source\repos\StudentDataBase\StudentDataBase\obj\Debug\StudentDataBase.csproj.CoreCompileInputs.cache
+C:\Users\student\source\repos\StudentDataBase\StudentDataBase\obj\Debug\StudentDataBase.exe
+C:\Users\student\source\repos\StudentDataBase\StudentDataBase\obj\Debug\StudentDataBase.pdb
